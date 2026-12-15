@@ -7,7 +7,7 @@ EXPECTED_SKILLS = [
     ("Manual & Exploratory Testing", 95),
     ("Test Strategy & Coverage Design", 90),
     ("Python, JavaScript & SQL", 90),
-    ("API & Integration Testing (Postman, ChaiJS)", 90),
+    ("API & Integration Testing (Postman, ChaiJS)", 95),
     ("CI/CD & Release Gating (GitHub Actions, Azure DevOps)", 90),
     ("Salesforce & Data Validation", 85),
 ]

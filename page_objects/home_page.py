@@ -8,7 +8,7 @@ from page_objects.base_page import BasePage
 
 
 class HomePage(BasePage):
-    TITLE = "Mark Custard - QA & Automation Engineering Lead"
+    TITLE = "Mark Custard - SDET & Full-Stack Engineer"
 
     # Every section the navigation menu links to, in menu order.
     SECTIONS = (

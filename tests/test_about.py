@@ -8,7 +8,7 @@ EXPECTED_FACTS = {
     "Phone": "(360) 771-0564",
     "City": "Ridgefield, Washington",
     "Experience": "7+ Years",
-    "Specialization": "QA, Automation & Full-Stack",
+    "Specialization": "SDET, API Testing & Full-Stack",
     "Email": "mark.a.custard@gmail.com",
     "Freelance": "Available",
 }
@@ -22,7 +22,7 @@ def about(site):
 
 @pytest.mark.smoke
 def test_about_headline(about):
-    assert about["headline"] == "QA & Automation Engineering Lead"
+    assert about["headline"] == "SDET — Test Automation & Full-Stack Engineering"
 
 
 @pytest.mark.parametrize("label, value", sorted(EXPECTED_FACTS.items()))

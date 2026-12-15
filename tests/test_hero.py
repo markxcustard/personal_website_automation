@@ -7,11 +7,11 @@ from page_objects.home_page import HomePage
 # The article lives inside each item, so "an API Testing Specialist" is
 # possible. With "I'm a" fixed in the markup it read "I'm a API ...".
 EXPECTED_ROLES = [
+    "an SDET",
     "a QA & Automation Lead",
     "a Test Automation Engineer",
-    "a Full-Stack Engineer",
     "an API Testing Specialist",
-    "a Test Strategy Owner",
+    "a Full-Stack Engineer",
 ]
 
 
@@ -86,17 +86,19 @@ def test_the_hero_types_forward_through_the_ampersand(home):
     So this asserts the span is seen part-way through the first role at
     several distinct lengths *beyond* the ampersand.
     """
-    first_role = EXPECTED_ROLES[0]
-    assert "&" in first_role, "this guard depends on the first role containing '&'"
-    stalled_at = first_role.index("&")
+    # Whichever role carries the ampersand — it sits second in the rotation so
+    # the sample window reaches it without waiting out the whole cycle.
+    role = next((r for r in EXPECTED_ROLES if "&" in r), None)
+    assert role, "this guard depends on one role containing '&'"
+    stalled_at = role.index("&")
 
-    seen = home.sample_typed_text()
+    seen = home.sample_typed_text(seconds=16.0)
 
     partials = [
         text
         for text in seen
-        if first_role.startswith(text) and stalled_at < len(text) < len(first_role)
+        if role.startswith(text) and stalled_at < len(text) < len(role)
     ]
     assert len(partials) >= 3, (
-        f"expected the role to be typed past the '&' in steps; saw {seen}"
+        f"expected {role!r} to be typed past the '&' in steps; saw {seen}"
     )

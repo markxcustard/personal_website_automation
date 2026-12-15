@@ -7,8 +7,8 @@ import pytest
 EXPECTED_COLUMN_TITLES = ["Summary", "Education", "Professional Experience", "Projects"]
 
 EXPECTED_ROLES = [
+    "Senior QA Automation Engineer",
     "Full Stack Developer",
-    "QA Analyst — Manual | Automation",
     "Senior QA Engineer",
     "QA Analyst",
     "QA Engineer",
@@ -21,7 +21,7 @@ EXPECTED_EDUCATION = [
     "Bachelor of Laws (LLB) in Business Law",
 ]
 
-CURRENT_RESUME_PDF = "mark_custard_sdet_resume_10_2026.pdf"
+CURRENT_RESUME_PDF = "mark_custard_sdet_resume_12_2026.pdf"
 
 EXPECTED_PROJECTS = ["AI-Directed DJ Mixing System"]
 

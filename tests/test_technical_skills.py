@@ -25,6 +25,9 @@ KEY_TOOLS = [
     ("Frameworks & Libraries", "Behave"),
     ("Test Practices & Methodologies", "Page Object Model (POM)"),
     ("Version Control & CI/CD", "GitHub Actions"),
+    ("Types of Testing", "Access-Control Testing"),
+    ("Cloud & Databases", "DB2"),
+    ("Developer Tools & Integrations", "Fiserv"),
 ]
 
 

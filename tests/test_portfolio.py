@@ -45,9 +45,9 @@ EXPECTED_CARDS = [
 
 # The headline number each card advertises.
 METRICS = {
-    "Personal Website Automation": "179 tests",
-    "BDD Personal Website": "95 scenarios",
-    "Cypress Portfolio Tests": "179 tests",
+    "Personal Website Automation": "182 tests",
+    "BDD Personal Website": "98 scenarios",
+    "Cypress Portfolio Tests": "182 tests",
     "Flight Delay Notifier": "91 tests",
     "Pandas Filtering Films": "54 tests",
     "Films CRUD": "60 tests",
